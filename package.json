@@ -1,0 +1,55 @@
+{
+  "name": "app-store-connect-sales",
+  "version": "0.1.0",
+  "description": "Pull App Store Connect sales reports directly — ES256 JWT, gzipped TSV parsing. No RevenueCat, ~250 lines.",
+  "keywords": [
+    "app-store-connect",
+    "app-store",
+    "appstore",
+    "sales-reports",
+    "ios",
+    "revenue",
+    "indie",
+    "revenuecat"
+  ],
+  "license": "MIT",
+  "author": "Harry Seo (JeongHu Seo)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harry-seo-git/app-store-connect-sales.git"
+  },
+  "homepage": "https://github.com/Harry-seo-git/app-store-connect-sales#readme",
+  "bugs": {
+    "url": "https://github.com/Harry-seo-git/app-store-connect-sales/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "jose": "^5.9.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
